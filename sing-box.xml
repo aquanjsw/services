@@ -1,0 +1,11 @@
+<service>
+  <id>sing-box</id>
+  <description
+  >sing-box is a flexible, high-performance proxy solution.</description>
+  <executable>C:\ProgramData\scoop\shims\sing-box.exe</executable>
+  <arguments>run -C C:\ProgramData\sing-box</arguments>
+  <workingdirectory>C:\ProgramData\sing-box</workingdirectory>
+  <depend>tcpip</depend>
+  <logpath>C:\ProgramData\sing-box\logs</logpath>
+  <log mode="reset" />
+</service>

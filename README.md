@@ -8,6 +8,14 @@ All the packages should be installed via `scoop install -g`
 
 **Clone this repository to a safe location as `winsw` needs these files at runtime.**
 
+### sing-box
+
+stdio logs are go to `C:\ProgramData\sing-box\logs\sing-box.err.log`
+
+You may want to read them using `tail -f C:\ProgramData\sing-box\logs\sing-box.err.log`
+
+> `tail` can be a shim if you have `git` installed via scoop: `scoop shim add tail $env:GIT_INSTALL_ROOT\usr\bin\tail.exe`
+
 ### tailscaled
 
 The official service is `tailscale`, while this userspace service is `tailscaled`.

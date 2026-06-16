@@ -1,0 +1,11 @@
+<service>
+  <id>tailscaled</id>
+  <name>Tailscale in Userspace</name>
+  <description>tailscale daemon with userspace networking</description>
+  <executable>C:\ProgramData\scoop\shims\tailscaled.exe</executable>
+  <arguments
+  >--tun userspace-networking --socks5-server 127.0.0.1:1055</arguments>
+  <depend>tcpip</depend>
+  <logpath>C:\ProgramData\Tailscale\logs</logpath>
+  <log mode="reset" />
+</service>
